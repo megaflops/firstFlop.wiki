@@ -6,15 +6,16 @@ skill name is "**my control**"
 This requires a proprietary gateway at home connected to alexa cloud, and all switches lights fans are connected to gateway wirelessly.
 one require to have proprietary hardware board acting as switches with this skill.
 
-example of alexa utterances.
+**Example of alexa utterances.**
 ask my control to turn on bed room tube light
 ask my control to turn on room one light two
 ask my control to turn off tube light in guest room
 ask my control to turn off bed room fan
 
-basically each room has a given ID (1,2......), every light is the room also has a ID (1,2,3,4,5.......) and evey fan in the room also had ID.
+basically each room has a given ID (1,2......), every light is the room also has a ID (1,2,3,4,5.......) and every fan in the room also had ID.
 user can call with these ID or with given names (i.e "guest room" "bed room" "living room" "children room" etc or "tube light" "led light" "night lamp" "table fan" "ceiling fan" etc).
 
+**Requirements**
 This requires a proprietary gateway at home connected to alexa cloud, 
 and all switches lights fans are connected to gateway wirelessly.
 one also require to have proprietary hardware board acting as switch with this skill.
