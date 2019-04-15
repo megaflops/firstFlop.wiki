@@ -15,8 +15,9 @@ one require to have proprietary hardware board acting as switches with this skil
 ## ask my control for status of bed room led light
 ## ask my control for status of room one light two
 
-basically each room has a given ID (1,2......), every light is the room also has a ID (1,2,3,4,5.......) and every fan in the room also had ID.
-user can call with these ID or with given names (i.e "guest room" "bed room" "living room" "children room" etc or "tube light" "led light" "night lamp" "table fan" "ceiling fan" etc).
+basically each room has a given ID (1,2......) 
+i.e bed room has assigned ID as 1, living room has assigned ID as 2 etc, similarly each light and fan in a room also has a assigned ID.
+user can call with these ID (one, two, three, etc) or with given names (i.e "guest room" "bed room" "living room" "children room" etc or "tube light" "led light" "night lamp" "table fan" "ceiling fan" etc).
 
 **Requirements**
 This requires a proprietary gateway at home connected to alexa cloud, 
