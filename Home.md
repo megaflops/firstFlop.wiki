@@ -23,3 +23,19 @@ user can call with these ID (one, two, three, etc) or with given names (i.e "gue
 This requires a proprietary gateway at home connected to alexa cloud, 
 and all switches lights fans are connected to gateway wirelessly.
 one also require to have proprietary hardware board acting as switch with this skill.
+
+## system components
+Communication is based on mqtt client and broker.
+Broker can be hosted locally on gateway inside home, in this case all end devices will access this mqtt broker for request and response. Another mqtt broker should be hosted on public cloud to be accessible to home gateway and cloud component to interact with each other.User end point, which can be alexa skill on AWS or any browser client will talk to cloud component which in turn will talk to home gateway. 
+Alternatively one mqtt broker can be hosted on cloud for all.
+
+### cloud component
+source code for cloud component is at path firstFlop/projectSource/alexa/cloudSimulator.
+
+### Gateway component
+ gateway has two sub component
+ a. device client, source code path firstFlop/projectSource/alexa/gateway/deviceClient
+ b. cloud component, source code path gateway firstFlop/projectSource/alexa/gateway/cloudClient
+
+## end device
+end device is based in esp8266 based h/w board, with mqtt as communication channel
